@@ -1,15 +1,15 @@
 class Heimr < Formula
   desc "Sync the setup of your Macs with a Git repository in both directions"
   homepage "https://heimr.sh"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SveWro/heimr/releases/download/v0.3.1/heimr-aarch64-apple-darwin.tar.xz"
-      sha256 "7343c4cefc09282c7173c72761f23e80357a331661dfdf649f539d697f4e8cba"
+      url "https://github.com/SveWro/heimr/releases/download/v0.3.2/heimr-aarch64-apple-darwin.tar.xz"
+      sha256 "3670e280ddf1a8c92852557540b7235e5ad4a1561a4375fb2cf331838b9fc1a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SveWro/heimr/releases/download/v0.3.1/heimr-x86_64-apple-darwin.tar.xz"
-      sha256 "e410a0eb8a6578fe7f4219f31b4e673fad37152679f30b40f0ba8e7604fad1da"
+      url "https://github.com/SveWro/heimr/releases/download/v0.3.2/heimr-x86_64-apple-darwin.tar.xz"
+      sha256 "8335de744b9963b99804d208776b7e5af98c1a7a7bffd2fe4b67e23db24880ee"
     end
   end
   license "GPL-3.0-only"
